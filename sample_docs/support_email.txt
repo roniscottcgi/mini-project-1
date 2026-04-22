@@ -1,0 +1,18 @@
+Subject: Data Load Delay - Daily Claims Feed
+
+Hi team,
+
+The daily claims feed did not land before the 6:00 AM SLA today. We checked the scheduler and found that the upstream extract job failed at 4:12 AM due to a storage threshold alert. The source team has restarted the extract and estimates delivery by 9:30 AM.
+
+Impacts:
+- Claims dashboard will show yesterday's numbers until the corrected feed is loaded
+- Finance reconciliation may be delayed by 2 to 3 hours
+- Client reporting team should hold outbound summaries until confirmation
+
+Actions:
+- Ravi to validate the restarted extract
+- Anita to notify reporting users
+- Platform team to review storage alert thresholds before Friday
+
+Risk level: Medium
+Owner: Ravi

@@ -1,0 +1,19 @@
+Weekly Steering Committee Notes
+
+Date: Monday
+Attendees: Delivery lead, data architect, QA lead, business SME, project manager
+
+Key points:
+1. The AI pilot demo was well received by stakeholders.
+2. The team agreed to limit the first release to summarization and document search.
+3. Security review must be completed before any external user testing.
+4. The project manager asked for a revised effort estimate by next Wednesday.
+5. A risk was raised regarding laptop performance for local model testing.
+
+Action items:
+- Data architect to publish revised solution diagram
+- QA lead to prepare 10 evaluation scenarios
+- Project manager to update the RAID log
+
+Owner: Project manager
+Risk level: Low

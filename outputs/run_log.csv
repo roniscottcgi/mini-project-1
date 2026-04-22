@@ -1,0 +1,78 @@
+timestamp,backend,model,task,input_chars,output_preview
+2026-04-19T19:25:44.291023,ollama,qwen2.5:3b,Summarize,4,"- Focuses on decision-making processes
+- Addresses potential risks associated with projects or initiatives
+- Identifies specific actions required to mitigate risks
+- Sets clear deadlines for completing tasks or making decisions"
+2026-04-19T19:36:50.010174,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts over 50 USD are required, and meal expenses without receipts have a cap.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may lead to reimbursement delays.
+- Policy owner is Corporate Finance; effective date is January 1."
+2026-04-19T19:37:05.530416,ollama,qwen2.5:3b,Classify,438,Policy / Procedure
+2026-04-19T19:37:10.898319,ollama,qwen2.5:3b,Extract,438,"{
+  ""document_type"": """",
+  ""owner"": ""Corporate Finance"",
+  ""action_items"": [],
+  ""due_dates"": [],
+  ""risk_level"": """"
+}"
+2026-04-19T19:37:18.597049,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+#### Purpose:
+This policy outlines guidelines for submitting expense claims related to business travel. It ensures timely documentation and compliance with financial regulations.
+
+#### Procedures:
+
+1. **Time Limit for Expense Claims Submission**:
+   Employees must submit their expense reports within ten (10) business days after returning from a trip. This timeframe is critical for accurate reimbursement processing.
+
+2. **Hotel Receipts**:
+   Any hotel receipts ex"
+2026-04-19T19:38:11.756968,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-19T19:38:24.154420,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"
+2026-04-19T19:38:44.775526,ollama,qwen2.5:3b,Rewrite,721,"Subject: Data Load Delay - Daily Claims Feed
+
+Dear Team,
+
+We are writing to inform you of a delay in the daily claims feed, which failed to land by 6:00 AM as per our Service Level Agreement (SLA) today. Upon inspection of the scheduler, we discovered that an upstream extract job encountered issues at 4:12 AM due to a storage threshold alert. The source team has since restarted this job and is expecting it to be delivered by 9:30 AM.
+
+Impacts:
+- The claims dashboard will display data from the pr"
+2026-04-20T19:06:13.003155,ollama,qwen2.5:3b,Summarize,721,"- Delay in data load affects claims dashboard, finance reconciliation, and client reports.
+- Upstream extract job failure due to storage threshold alert triggered the delay.
+- Restarted extract estimated to be available by 9:30 AM, impacting daily operations until then.
+- Actions include validating the restarted extract, notifying reporting users, and reviewing storage thresholds.
+- Risk level is medium, with Ravi as the owner."
+2026-04-20T19:06:21.046835,ollama,qwen2.5:3b,Extract,721,"```json
+{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}
+```"
+2026-04-20T19:08:39.851484,ollama,qwen2.5:3b,Rewrite,721,"Subject: Data Load Delay - Daily Claims Feed
+
+Dear Team,
+
+I am writing to inform you of a data load delay for the daily claims feed, which did not meet our scheduled landing time of 6:00 AM today. Our investigation revealed that an upstream extract job failed at 4:12 AM due to a storage threshold alert.
+
+The source team has already initiated a restart of the extract process and estimates that the corrected data will be available by 9:30 AM.
+
+Impacts:
+- The claims dashboard will display yesterday"
