@@ -1,11 +1,20 @@
 import streamlit as st
 import requests
 import pandas as pd
+import json
 from pathlib import Path
 from datetime import datetime
 
-def build_prompt(task, text):
+
+# def retrieve_text(file, task, item, text):
+#     with open(file, 'r') as f:
+#         messages = json.load(f)
+#
+#     return messages.get(item, "Generic message: Action unknown.")
+
+def build_prompt(task, item, text):
     if task == "Summarize":
+        # retrieve_text('prompts/summarize_prompt.json', task, item, text)
         return f"""You are a business analyst.
 Summarize the following text into exactly 5 concise bullet points.
 Focus on decisions, risks, actions, and deadlines.
@@ -56,14 +65,30 @@ backend = st.sidebar.selectbox("Backend", ["ollama", "lmstudio"])
 default_url = "http://localhost:11434" if backend == "ollama" else "http://localhost:1234"
 base_url = st.sidebar.text_input("Base URL", value=default_url)
 model = st.sidebar.text_input("Model", value="qwen2.5:3b" if backend == "ollama" else "qwen2.5-3b-instruct")
-task = st.selectbox("Task", ["Summarize", "Classify", "Extract", "Rewrite"])
+
+# task = st.selectbox("Task", ["Summarize", "Classify", "Extract", "Rewrite"])
+
+data = {
+    "Summarize": ["summarize", "summarize_concisely", "summarize_concisely_with_focus"],
+    "Classify": ["Rice", "Drink", "Meat"],
+    "Extract": ["Phone", "Laptop", "Camera"],
+    "Rewrite": ["Phone", "Laptop", "Camera"]
+}
+
+task = st.selectbox("Select a Category", list(data.keys()))
+
+item = st.selectbox("Select Item", data[task])
+
+st.write(f"You selected: {item} from {task}")
+# task = st.selectbox("Task", ["Summarize", "Classify", "Extract", "Rewrite"])
+# task = st.selectbox("Task", ["Summarize", "Classify", "Extract", "Rewrite"])
 
 uploaded = st.file_uploader("Upload a .txt or .md file", type=["txt", "md"])
 text = uploaded.read().decode("utf-8", errors="ignore") if uploaded else ""
 text = st.text_area("Or paste text", value=text, height=260)
 
 if st.button("Run") and text.strip():
-    prompt = build_prompt(task, text)
+    prompt = build_prompt(task, item, text)
     with st.spinner("Generating..."):
         output = generate(prompt, model, backend, base_url)
     st.subheader("Output")

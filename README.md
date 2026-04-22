@@ -10,7 +10,6 @@ Install Ollama: https://docs.ollama.com/quickstart
 
 **0. Quickstart**
 ```shell
-cd /path/to/mini_project_1_local_prompt_lab
 source .venv/bin/activate
 python3 -m streamlit run app.py
 ```
@@ -23,17 +22,15 @@ ollama pull qwen2.5:3b
 
 **2. Create env:**
 ```shell
-python -m venv .venv
+python3 -m venv .venv
 ```
-
-Windows:
-```shell
-.venv\Scripts\activate
-```
-
 Mac/Linux:
 ```shell
 source .venv/bin/activate
+```
+Windows:
+```shell
+.venv\Scripts\activate
 ```
 
 **3. Install packages:**

@@ -76,3 +76,66 @@ The source team has already initiated a restart of the extract process and estim
 
 Impacts:
 - The claims dashboard will display yesterday"
+2026-04-22T01:50:20.610687,ollama,qwen2.5:3b,Summarize,698,"- AI pilot demo received positive feedback.
+- Limited first release to summarization and document search.
+- Security review must be completed before external user testing.
+- Effort estimate needs to be revised by next Wednesday.
+- Risk identified regarding laptop performance for local model testing."
+2026-04-22T02:01:17.193139,ollama,qwen2.5:3b,Summarize,698,"- The AI pilot demo received positive feedback from stakeholders.
+- Summarization and document search were agreed upon as the initial release features.
+- Security review must be completed prior to external user testing.
+- A revised effort estimate is required by next Wednesday.
+- Laptop performance for local model testing was identified as a risk."
+2026-04-22T02:19:34.821693,ollama,qwen2.5:3b,Summarize,698,"Weekly Steering Committee Notes
+
+Date: Monday  
+Attendees: Delivery Lead, Data Architect, Quality Assurance (QA) Lead, Business Subject Matter Expert (SME), Project Manager
+
+Key Points:
+1. The AI pilot demonstration was well received by stakeholders.
+2. The team agreed to limit the initial release to summarization and document search functionalities.
+3. Security reviews must be completed before any external user testing can proceed.
+4. The project manager requested a revised effort estimate for "
+2026-04-22T02:20:54.118212,ollama,qwen2.5:3b,Summarize,698,"**Weekly Steering Committee Notes**
+
+Date: Monday  
+Attendees: Delivery Lead, Data Architect, QA Lead, Business SME, Project Manager  
+
+Key Points:
+1. The AI pilot demo was favorably received by stakeholders.
+2. The team agreed to limit the first release to summarization and document search functionalities.
+3. A security review must be completed before any external user testing can proceed.
+4. The project manager requested a revised effort estimate for submission next Wednesday.
+5. There is a ri"
+2026-04-22T02:21:04.033341,ollama,qwen2.5:3b,Summarize,698,"Weekly Steering Committee Notes
+
+Date: Monday  
+Attendees: Delivery Lead, Data Architect, Quality Assurance (QA) Lead, Business Subject Matter Expert (SME), Project Manager  
+
+Key Points:
+1. The AI pilot demo received positive feedback from stakeholders.
+2. The team decided to focus the initial release on summarization and document search functionality.
+3. The security review must be completed prior to any external user testing.
+4. The project manager requested a revised effort estimate by next "
+2026-04-22T02:27:02.426034,ollama,qwen2.5:3b,Summarize,721,"Subject: Data Load Delay - Daily Claims Feed
+
+Dear Team,
+
+I hope this message finds you well. The daily claims feed failed to load by 6:00 AM today, which is outside of our Service Level Agreement (SLA). Upon investigation, we discovered that the upstream extract job encountered an issue at 4:12 AM due to a storage threshold alert. The source team has since restarted this process and estimates it will deliver by 9:30 AM.
+
+Impacts:
+- The claims dashboard will display yesterday's data until the co"
+2026-04-22T02:27:15.639087,ollama,qwen2.5:3b,Summarize,721,"Subject: Data Load Delay - Daily Claims Feed
+
+Dear Team,
+
+I am writing to inform you of a recent issue with the daily claims feed, which failed to meet our scheduled landing time at 6:00 AM. Upon review, we discovered that an upstream extract job encountered a failure due to a storage threshold alert at approximately 4:12 AM. The source team has since restarted this job and estimates its completion by 9:30 AM.
+
+Impacts:
+- The claims dashboard will display yesterday's data until the corrected fee"
+2026-04-22T02:27:48.364781,ollama,qwen2.5:3b,Summarize,438,"Travel Reimbursement Policy Excerpt
+
+Employees are required to submit expense claims within ten business days of returning from a trip. Receipts for all hotel expenses exceeding US$50 must be provided. Meal expenses without supporting receipts will be limited according to the standard per diem rate. Prior approval is necessary from the cost center manager for international travel. Delays in submitting claims may lead to delays in reimbursement processing. 
+
+Policy Owner: Corporate Finance  
+Effe"

@@ -1,0 +1,5 @@
+{
+    "summarize": "You are a business analyst.\n//Summarize the following text into exactly 5 concise bullet points.\n//Focus on decisions, risks, actions, and deadlines.\n//Text:",
+    "summarize_concisely": "Something went wrong. Please try again.",
+    "summarize_concisely_with_focus": "Goodbye! Have a nice day."
+}
