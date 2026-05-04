@@ -70,6 +70,7 @@ pandas
 python-dotenv
 
 #### Troubleshooting
-* Model too slow ->  switch to a smaller model
-* Invalid JSON ->  retry with stronger JSON-only prompt
-* Connection error -> verify local server and port
+* Model too slow →  switch to a smaller model
+* Invalid JSON →  retry with stronger JSON-only prompt
+* Connection error → verify local server and port
+

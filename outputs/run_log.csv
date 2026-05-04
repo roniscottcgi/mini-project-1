@@ -76,3 +76,377 @@ The source team has already initiated a restart of the extract process and estim
 
 Impacts:
 - The claims dashboard will display yesterday"
+2026-04-22T18:59:08.208571,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD are required; meal expenses without receipts are capped at the standard per diem.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays.
+- Policy owner is Corporate Finance, effective since January 1."
+2026-04-23T02:00:41.108773,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD are required for all claims.
+- Meal expenses without receipts are capped at the per diem rate.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays."
+2026-04-23T02:10:26.021537,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD must be attached.
+- Meal expenses without receipts are capped at the standard per diem.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays."
+2026-04-23T02:10:35.394496,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Excerpt
+
+Our policy mandates that expense claims must be submitted by employees within ten business days following their return from a trip. Additionally, all hotel receipts exceeding USD 50 must be provided as evidence. Meal expenses without supporting receipts are limited to the per diem rate standard. For international travel, prior approval from the cost center manager is required. Furthermore, repeated late submissions may lead to delays in reimbursement processi"
+2026-04-23T02:11:07.126390,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Excerpt
+
+All expense claims must be submitted within ten business days of returning from a trip. Receipts for all hotel bills exceeding USD 50 must be provided along with the claim. For meal expenses not accompanied by receipts, reimbursement is capped at the standard per diem rate. Approval from the Cost Center Manager is required for international travel prior to departure. Repeated late submissions may result in delays in reimbursement processing.
+
+Policy Owner: Co"
+2026-04-23T02:27:34.342153,ollama,qwen2.5:3b,Rewrite,438,"**Travel Reimbursement Policy**
+
+Employees are required to submit expense claims within ten business days of returning from a trip. Receipts for hotel expenses exceeding USD 50 must be attached. Meals without receipts will be reimbursed at the standard per diem rate. For international travel, prior approval from the Cost Center Manager is mandatory. Repeated late submissions may lead to delays in reimbursement processing.
+
+**Policy Owner:** Corporate Finance  
+**Effective Date:** January 1"
+2026-04-23T02:28:54.056512,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Excerpt
+
+All employees must submit expense claims within ten business days of returning from a trip. All hotel receipts exceeding US$50 must be provided. Meal expenses without supporting receipts are capped at the per diem rate established by standard policy.
+
+For international travel, prior approval is required from the cost center manager. In cases of late submissions, such as repeated instances, there may be delays in reimbursement processing.
+
+Policy Owner: Corpor"
+2026-04-23T02:28:59.779343,ollama,qwen2.5:3b,Rewrite,438,"**Travel Reimbursement Policy**
+
+All employees are required to submit expense claims within ten business days following their return from a trip. Additionally, all hotel receipts exceeding $50 USD must be attached for consideration. Meal expenses without supporting documentation shall not exceed the per diem standard.
+
+For international travel, prior approval from the cost center manager is mandatory. Repeated late submissions may lead to delays in reimbursement processing.
+
+**Policy Owner:** Co"
+2026-04-23T02:29:02.901488,ollama,qwen2.5:3b,Rewrite,438,"**Travel Reimbursement Policy**
+
+Employees are required to submit expense claims within ten business days of returning from a trip. Receipts for all hotel expenses exceeding USD50 must be attached. Meal expenses without receipts will not exceed the standard per diem rate.
+
+For international travel, prior approval is necessary from the cost center manager. Furthermore, repeated late submissions may cause delays in reimbursement processing. 
+
+**Policy Owner:** Corporate Finance  
+**Effective Date:"
+2026-04-23T02:29:05.219411,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Excerpt
+
+Employees shall submit expense claims no later than ten business days following their return from a trip. Receipts for hotel expenses exceeding US$50 must be attached. Meal expenses without receipts are limited to the per diem standard. Approval from the cost center manager is required prior to international travel. Late submissions may result in delays in reimbursement processes. 
+
+Policy Owner: Corporate Finance  
+Effective Date: January 1"
+2026-04-23T02:29:08.690300,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+#### Purpose and Scope:
+This policy outlines procedures for employees to claim expenses related to business trips, ensuring timely submission of claims and maintaining financial integrity. The aim is to facilitate accurate reimbursement while adhering to compliance requirements.
+
+#### Submission Requirements:
+Employees must submit expense claims within 10 business days following the return from travel. 
+
+#### Documented Receipts Requirement:
+All hotel receipts ex"
+2026-04-23T02:29:15.561205,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+#### Purpose:
+
+This document outlines the procedures for employees to follow when submitting expense claims related to business travel. It aims to ensure that all reimbursable expenses are processed efficiently and accurately within a specified timeframe.
+
+#### Key Points:
+
+1. **Submission Deadline:**
+   - Employees must submit their expense claims no later than ten (10) business days following the date of return from a trip.
+   
+2. **Receipt Requirements:**
+   -"
+2026-04-23T02:29:33.031301,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above $50 USD are required; meal expenses without receipts have a cap.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays.
+- Policy effective since January 1, managed by Corporate Finance."
+2026-04-23T02:29:37.160688,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD are required to be attached.
+- Meal expenses without receipts are capped at the standard per diem.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays."
+2026-04-23T02:29:38.927619,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD are required; meal expenses without receipts are capped at per diem rates.
+- International travel requires prior approval from the cost center manager.
+- Repeated late submissions may result in reimbursement delays.
+- Policy owner: Corporate Finance, Effective date: January 1."
+2026-04-23T02:29:40.581293,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days after returning from travel.
+- Hotel receipts above 50 USD are required; meal expenses without receipts have a cap at the per diem rate.
+- International travel requires prior approval from the cost center manager.
+- Policy owner is Corporate Finance, effective as of January 1.
+- Late submissions may lead to reimbursement delays."
+2026-04-23T02:29:42.153534,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days of returning from travel.
+- Hotel receipts above 50 USD are required; meal expenses without receipts have a cap.
+- International travel requires prior approval and submission deadlines apply.
+- Policy owner is Corporate Finance, effective since January 1.
+- Repeated late submissions may lead to reimbursement delays."
+2026-04-23T02:30:44.785197,ollama,qwen2.5:3b,Summarize,438,"- Employees must submit expense claims within 10 business days after returning from travel.
+- All hotel receipts over 50 USD must be provided with each claim.
+- Meal expenses without receipts are capped at the standard per diem.
+- International travel requires prior approval from the cost center manager.
+- Late submissions may lead to reimbursement delays."
+2026-04-23T02:30:53.768659,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy Excerpt
+
+Our policy mandates that employees submit expense claims within ten business days of returning from a trip. Receipts for hotel expenses exceeding $50 USD are required to be attached. For meal expenses without receipts, the standard per diem rate shall apply as an upper limit.
+
+For international travel, prior approval must be obtained from the cost center manager. Repeated late submissions could result in delays in reimbursement processing.
+
+### Policy Own"
+2026-04-23T02:31:40.654079,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy
+
+Employees are required to submit expense claims within ten business days of returning from a trip. All hotel receipts exceeding USD50 must be attached for review. Meal expenses without supporting documentation will be capped at the prevailing per diem rate. For international travel, prior approval from the cost center manager is mandatory. Delays in submission may lead to delayed reimbursements. 
+
+Policy Owner: Corporate Finance  
+Effective Date: January 1"
+2026-04-23T02:31:43.982188,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy
+
+We aim to ensure that expense claims related to business travel adhere to a clear and structured process. Employees are required to submit their expense reports within ten (10) business days of completing the trip. It is imperative that all hotel invoices exceeding USD 50 be provided as supporting documentation.
+
+For meal expenses not accompanied by receipts, we have established a maximum allowance based on the per diem rate. For international travel purposes, prior "
+2026-04-23T02:31:45.926680,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Overview
+
+Employees are required to submit expense claims within ten business days of returning from a trip. All hotel receipts exceeding USD 50 must be included with the submission. Meal expenses without supporting documentation will be capped at the standard per diem rate.
+
+For international travel, prior approval from the cost center manager is mandatory. Repeated late submissions may lead to delays in reimbursement processing.
+
+Policy Owner: Corporate Finance
+Effe"
+2026-04-23T02:31:48.140198,ollama,qwen2.5:3b,Rewrite,438,"**Travel Reimbursement Policy**
+
+We require that employees submit their expense claims within ten business days of returning from a trip. Additionally, all hotel receipts exceeding USD 50 must be attached. For meal expenses without supporting documentation, the reimbursement is limited to the standard per diem rate. International travel necessitates prior approval from the cost center manager. Late submissions may result in delays. 
+
+**Policy Owner:** Corporate Finance  
+**Effective Date:** Janu"
+2026-04-23T02:31:50.344861,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+#### Policy Overview:
+Employees must submit expense claims within ten (10) business days of returning from a travel trip. 
+
+All hotel receipts exceeding fifty United States dollars ($50 USD) must be provided with the submission.
+
+For meal expenses without supporting documentation, reimbursement is capped at the standard per diem rate.
+
+For international travel, prior approval from the cost center manager is mandatory.
+
+Repeated late submissions may result in dela"
+2026-04-23T02:32:26.280021,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy
+
+The following guidelines should ensure a clear and efficient process for expense claims related to business trips. 
+
+Employees are required to submit their travel expenses within ten (10) business days of returning from the trip.
+For all hotel receipts exceeding US$50, supporting documentation must be included with the claim.
+Meal expenses without receipt documentation will be reimbursed at the standard per diem rate only.
+Requests for international travel require pr"
+2026-04-23T02:32:28.832696,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy
+
+To ensure a clear and efficient process, employees must submit expense claims within ten (10) business days of returning from their travel. All hotel receipts exceeding $50 USD are required to be attached. Meal expenses without supporting documentation will be reimbursed at the prevailing per diem rate.
+
+For international travel, prior approval is necessary from the cost center manager before any expenditure can be submitted for reimbursement. Failure to adhere to th"
+2026-04-23T02:32:32.020206,ollama,qwen2.5:3b,Rewrite,438,"**Travel Reimbursement Policy**
+
+This policy outlines procedures for submitting expense claims related to business travel. Employees are required to submit their expense reports within ten (10) business days of returning from a trip. All hotel receipts exceeding USD 50 must be provided as supporting documentation. Meal expenses, without receipt, shall not exceed the per diem rate established by the standard policy.
+
+For international travel, prior approval is necessary and should be obtained fro"
+2026-04-23T02:33:23.182505,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+This document outlines the procedures and requirements for submitting expense claims related to business travel. The following guidelines must be adhered to ensure a smooth process:
+
+- Employees are required to submit all necessary expense claims within ten (10) working days of returning from a business trip.
+- All hotel receipts exceeding USD 50 must be provided with the claim submission.
+- Meal expenses without supporting receipts will be reimbursed at the stan"
+2026-04-23T02:33:29.209946,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy
+
+#### Purpose:
+This document outlines the procedures for submitting expense claims related to business travel, ensuring compliance with company policies and maintaining financial accountability.
+
+#### Submission Guidelines:
+- Employees are required to submit all expense claims within ten (10) business days of returning from a trip.
+- Receipts for hotel expenses exceeding USD 50 must be provided. 
+- Meal expenses without receipts are limited to the per diem rate se"
+2026-04-23T02:33:36.962448,ollama,qwen2.5:3b,Rewrite,438,"### Travel Reimbursement Policy Excerpt
+
+We require that all expense claims related to business travel be submitted within ten (10) business days of returning from such trips. It is imperative that any hotel receipts exceeding fifty United States Dollars ($50 USD) are provided as attachments. Meal expenses without corresponding receipts will be capped at the standard per diem rate.
+
+For international travel, prior approval must be obtained from the cost center manager. Delays in submitting claim"
+2026-04-23T02:34:29.759199,ollama,qwen2.5:3b,Rewrite,438,"Hey there! Let me tell you about a special rule for when grown-ups go on trips. Do you know what I mean by ""trip""? It's like when mommy or daddy goes to work somewhere far away and comes back later.
+
+So, here’s how it works:
+- The first thing is that if the grown-up who went on the trip comes back home, they need to tell us about their trip in 10 school days. That means if today is Monday, they need to say all about their trip by Friday.
+- When they give us information about where they stayed (t"
+2026-04-23T02:34:44.778657,ollama,qwen2.5:3b,Rewrite,438,"Hello little one! Let me tell you about a special rule for grown-ups who go on fun trips. Are you ready?
+
+Oh, it's like when you clean up your toys after playtime!
+When the big kids come back from their trip, they have to tell us what they spent money on right away. They need to do this within 10 days of coming home - that’s about as long as a very short bedtime story.
+
+Now, if they stay in a hotel for more than a week, they need to show us the paper with all their numbers written down so we can"
+2026-04-23T02:42:02.225909,ollama,qwen2.5:3b,Rewrite,438,"Hi there! Let me tell you about a special rule for grown-ups who go on fun trips. Are you ready?
+
+When you come back home from your trip, you need to say sorry if you forgot to bring some papers with you. You have to do this in less than one week after you get back.
+
+If the paper you forget is more than 50 shiny coins (that's how we measure money), then you need to take a picture of it or write down what you spent so we know where your money went.
+
+For the yummy snacks and meals, if you don't ha"
+2026-04-23T02:45:24.219698,ollama,qwen2.5:3b,Rewrite,438,"Hello little one! Let me tell you about a special rule for grown-ups who go on trips. This is what we call the ""Travel Rule Book"".
+
+When a grown-up comes back from their trip, they need to share how much money they spent with other grown-ups in the office. They must do this by the time I give you, which is 10 days after they come back.
+
+For hotel rooms that cost more than 50 big coins (which we call dollars), the grown-up needs to bring all their paper tickets. It's like bringing your drawing bo"
+2026-04-23T02:46:16.768372,ollama,qwen2.5:3b,Rewrite,438,"Certainly, here is a rewritten version of the text for a 100-year-old man:
+
+---
+
+**Travel Reimbursement Policy Excerpt**
+
+My good and venerable fellow,
+
+In times gone by, I would have been well over my century now. Travel reimbursement policies have come a long way since then, and these days they are quite rigid and precise.
+
+When the day returns from its journey on the travel ship, please be sure to file your expense claims no later than ten business days. No more, no less. This is the time lim"
+2026-04-23T02:49:29.839118,ollama,qwen2.5:3b,Rewrite,438,"Travel Reimbursement Policy Excerpt
+
+To ensure compliance and streamline our processes, we suggest that all expense claims be submitted within a swift period of ten business days post-travel. Additionally, please attach any hotel receipts exceeding $50 to maintain accurate accounting practices.
+
+For meals without a receipt, it is important that they fall under the standard per diem rate, as these are not subject to reimbursement.
+
+Regarding international travel, prior authorization from your res"
+2026-04-23T02:50:28.617895,ollama,qwen2.5:3b,Rewrite,438,"Sure, here's a funnier and clearer version of your text:
+
+---
+
+### Fun Travel Reimbursement Policy
+
+Hey there, fellow travelers! 
+
+First things first, we gotta keep things quick. Within 10 business days at the earliest, after you come back from your travels, it’s time to submit those expense claims—guaranteed!
+
+For hotel receipts that tip the scale above $50 USD, don't forget to bring them in. We can’t overlook these guys.
+
+Now, here's a quick catch: If you're eating out without any receipt, jus"
+2026-04-23T02:54:05.155662,ollama,qwen2.5:3b,Summarize,698,"- Weekly Steering Committee meeting discussed AI pilot demo reception and limited initial release scope.
+- Security review must precede external user testing, with revised effort estimate due next Wednesday.
+- Risk identified was related to laptop performance for local model testing.
+- Action items include publishing a solution diagram, preparing evaluation scenarios, and updating the RAID log.
+- Project manager has a low-risk responsibility."
+2026-04-23T02:54:08.775771,ollama,qwen2.5:3b,Classify,698,Meeting Notes
+2026-04-23T02:54:38.260799,ollama,qwen2.5:3b,Classify,698,Meeting Notes
+2026-04-23T02:55:24.603141,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:55:29.287689,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:55:30.119829,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:55:30.805046,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:55:31.530037,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:55:31.988023,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:55:32.587453,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:55:33.188157,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:55:33.912912,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:50.512735,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:52.230470,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:52.996039,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:53.346249,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:53.679857,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:53.816108,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:54.012321,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:54.233448,ollama,qwen2.5:3b,Classify,721,"Meeting Notes, Support Email"
+2026-04-23T02:56:56.709377,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:57.068503,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:57.206581,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:57.409273,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:57.588746,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:57.822719,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:58.027966,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:58.224545,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:58.420555,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:58.599421,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:56:58.805222,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:58.998369,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:59.202266,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:59.366928,ollama,qwen2.5:3b,Classify,721,Meeting Notes
+2026-04-23T02:56:59.565784,ollama,qwen2.5:3b,Classify,721,Support Email
+2026-04-23T02:58:40.061703,ollama,qwen2.5:3b,Extract,438,"{
+  ""document_type"": """",
+  ""owner"": ""Corporate Finance"",
+  ""action_items"": [],
+  ""due_dates"": [],
+  ""risk_level"": """"
+}"
+2026-04-23T02:59:10.872470,ollama,qwen2.5:3b,Extract,721,"```json
+{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}
+```"
+2026-04-23T02:59:15.607076,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"
+2026-04-23T02:59:18.227691,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"
+2026-04-23T02:59:19.961026,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"
+2026-04-23T02:59:21.721496,ollama,qwen2.5:3b,Extract,721,"```json
+{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}
+```"
+2026-04-23T02:59:34.311008,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"
+2026-04-23T02:59:39.078999,ollama,qwen2.5:3b,Extract,721,"{
+  ""document_type"": """",
+  ""owner"": ""Ravi"",
+  ""action_items"": [
+    ""Ravi to validate the restarted extract"",
+    ""Anita to notify reporting users"",
+    ""Platform team to review storage alert thresholds before Friday""
+  ],
+  ""due_dates"": [],
+  ""risk_level"": ""Medium""
+}"

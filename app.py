@@ -12,9 +12,9 @@ Focus on decisions, risks, actions, and deadlines.
 Text:
 {text}"""
     if task == "Classify":
-        return f"""Classify the following text into one label only:
+        return f"""Classify the following text into one list only:
 Meeting Notes, Support Email, Policy / Procedure, Client Communication.
-Return only the label.
+Return only the list.
 Text:
 {text}"""
     if task == "Extract":
